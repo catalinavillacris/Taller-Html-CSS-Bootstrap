@@ -1,0 +1,186 @@
+
+.coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.delius-regular {
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+
+  background-color: #ffffff; /* Este es el color de fondo */
+  background-color: #f9ecb7;
+background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2398dcec' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+
+  /* Opcional: Esta línea hace que el fondo se quede fijo al hacer scroll */
+  background-attachment: fixed;
+
+}
+
+.titulo {
+  background-color: #FFF4DB;
+}
+
+.curved-title-container {
+  text-align: center;
+  margin-top: 50px;
+  padding-left: 250px;
+}
+
+.curved-title-container path {
+  fill: transparent; 
+}
+
+.curved-title-container text {
+  fill: #F05F43; 
+  text-shadow: 2px 5px #6AB0E6;
+  font-family: 'Coiny', sans-serif;
+  font-size: 50px;
+  text-transform: uppercase;
+  letter-spacing: -4px;
+  text-anchor: middle;
+}
+
+.podium-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 400px;
+  padding: 15px 0;
+}
+
+.character-info {
+  width: 100%;
+}
+
+.character-info h4 {
+  font-family: 'Delius', sans-serif;
+  color: #000;
+  margin: 0;
+  line-height: 1.2;
+  font-size: 30px;
+}
+
+.character-image {
+  max-width: 100%;
+  max-height: 250px;
+  height: auto;
+}
+
+.lista-paises h4{
+  font-family: 'Coiny', sans-serif;
+  color: #69B3F0;
+  text-shadow: 3px 2px #FADBFF;
+  letter-spacing: -2px;
+  margin: 0;
+  line-height: 1.2;
+  font-size: 40px;
+  text-transform: uppercase;
+  padding-left: 65px;
+  padding-top: 30px;
+}
+
+.lista-paises .list-group-item {
+  border: none; 
+  padding-left: 100px; 
+  padding-right: 0; 
+}
+
+.lista-paises .fw-bold {
+  font-family: 'Coiny', sans-serif; 
+  font-size: 1.5rem; 
+  margin-bottom: 0; 
+  color:#0C39C7 ;
+}
+
+.lista-paises .podio-paises {
+  font-family: 'Delius', sans-serif; 
+  font-size: 20px;
+  line-height: 1.6; 
+}
+
+.odio-Cinnamoroll h4 {
+  font-family: 'Coiny', sans-serif;
+  color: #69B3F0;
+  text-shadow: 3px 2px #FADBFF;
+  letter-spacing: -2px;
+  font-size: 40px;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  padding-top: 40px;
+  padding-bottom: 20px;
+}
+
+.odio-Cinnamoroll .card{
+  border: none; 
+}
+
+.odio-Cinnamoroll .card-img-top {
+  width: 100%;
+}
+
+.odio-Cinnamoroll .card-text{
+  font-family: 'Delius', sans-serif;
+  font-size: 20px;
+  align-items: center;
+  background-color: #DBF1FF;
+
+}
+
+.odio-Cinnamoroll p{
+  font-family: 'Delius', sans-serif;
+  font-size: 30px;
+  font-display: block ;
+
+}
+
+.menciones h4{
+  font-family: 'Coiny', sans-serif;
+  color: #69B3F0;
+  text-shadow: 3px 2px #FADBFF;
+  letter-spacing: -2px;
+  font-size: 40px;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  padding-top: 40px;
+}
+
+.menciones h6{
+  font-family: 'Coiny', sans-serif;
+  color: #69B3F0;
+  letter-spacing: -2px;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  padding-bottom: 40px;
+}
+
+.menciones .card{
+  border: none; 
+}
+
+.menciones .card-img-top{
+  width: 100%;
+}
+
+.menciones .container{
+  padding: 100px;
+}
+
+form {
+  font-family: 'Delius', sans-serif; 
+}
+
+form legend {
+  font-family: 'Coiny', sans-serif; /* Usamos la fuente divertida */
+  font-size: 2.5rem; /* Un tamaño grande */
+  color: #69B3F0;     /* Color azul que has usado antes */
+  text-shadow: 2px 2px #FADBFF; /* Sombra rosa para efecto 3D */
+  text-align: center; /* Centramos el título */
+  margin-bottom: 30px; /* Espacio debajo del título */
+}
